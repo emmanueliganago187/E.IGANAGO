@@ -1,0 +1,366 @@
+/* For mobile phone */
+body{
+    background-color: white;
+}
+
+nav{
+    display: grid;
+    position: fixed;
+    background-color: #30353a;
+    width: 424.7px;
+    height: 85px;
+    margin-left: -8px;
+    margin-top: -8px;
+    border-bottom: 4px solid green;
+    z-index: 100;
+}
+
+.comname{
+    margin-bottom: -22px;
+}
+
+.high{
+    display: flex;
+    column-gap: 60px;
+    justify-content: center;
+}
+
+.techname{
+    color: green;
+    margin-left: 100px;
+}
+
+technameh{
+    color: green;
+    margin-left: 100px;
+}
+
+.str{
+    color: white;
+}
+
+.home{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.home:hover{
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.about{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.about:active{
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.service{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.service:{
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.b{
+    position: relative;
+    width: 424.7px;
+    height: auto;
+    margin-top: 72px;
+    margin-left: -9px;
+    opacity: 0.8;
+}
+
+.container{
+    position: absolute;
+    margin-top:-300px;
+    margin-left: 90px;
+}
+
+.afp{
+    color: white;
+    width: 250px;
+    font-size: 46px;
+    margin-left: 10px;
+}
+
+.pl{
+    color: white;
+    width: 270px;
+}
+
+section{
+    width: 423.5px;
+    height: 170px;
+    padding-top: 20px;
+    background-color: #30353a;
+    margin-left: -8px;
+    margin-top: -3.4px;
+}
+
+.subscribe{
+    color: white;
+    margin: 0;
+    margin-left: 35px;
+}
+
+.sctools{
+    display: grid;
+    role-gap: 40px;
+    grid-templa
+}
+
+.input{
+    width: 260px;
+    margin-left: 30px;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 85px;
+    padding-top: 11px;
+    padding-bottom: 11px;
+    border: none;
+    border-radius: 50px;
+    outline: none;
+}
+.btn{
+    color: white;
+    background-color: green;
+    font-size: 18px;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    margin-left: 30px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 50px;
+}
+
+.btn:active{
+    color: green;
+    background-color: white;
+} 
+
+.secdiv{
+    width: 423.5px;
+    height: 800px;
+    background-color: white;
+}
+
+.html{
+    width: 340px;
+    height: 230px;
+    background-color: white;
+    margin-top: 50px;
+    margin-left: 41px;
+    border-radius: 30px;
+    box-shadow: 1px 2px 6px 8px #DDDDDD;
+}
+
+.css{
+    width: 340px;
+    height: 240px;
+    background-color: white;
+    margin-top: 30px;
+    margin-left: 41px;
+    border-radius: 30px;
+    box-shadow: 1px 2px 6px 8px #DDDDDD;
+}
+
+.js{
+    width: 340px;
+    height: 230px;
+    background-color: white;
+    margin-top: 30px;
+    margin-left: 41px;
+    border-radius: 30px;
+    box-shadow: 1px 2px 6px 8px #DDDDDD;
+}
+
+.himg{
+    width: 130px;
+    margin-top: 30px;
+    margin-left: 105px;
+}
+
+.simg{
+    width: 130px;
+    height: 140px;
+    margin-top: 30px;
+    margin-left: 105px;
+}
+
+.jsimg{
+    width: 130px;
+    margin-top: 30px;
+    margin-left: 107px;
+}
+
+.lannameh{
+    margin-left: 130px;
+}
+
+.lannamec{
+    margin-left: 139px;
+}
+
+.lannamej{
+    margin-left: 121px;
+}
+
+footer{
+    width: 403.5px;
+    margin-top: 70px;
+    margin-left: -8px;
+    margin-bottom: -8px;
+    background-color: green;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 10px;
+    padding-right: 10px;  
+}
+
+.cr{
+    color: white;
+    margin-left: 70px;
+}
+
+.ab{
+    position: relative;
+    width: 424.7px;
+    height: 150px;
+    margin-top: 10px;
+    margin-left: -9px;
+    opacity: 0.8;
+}
+
+.con{
+    color: white;
+    position: absolute;
+    margin-top:-70px;
+    margin-left: 135px;
+    font-size: 40px;
+}
+
+.sediv{
+    width: 300px;
+    height: 1160px;
+    background-color: #DDDDDD;
+    margin-top: 27px;
+    margin-left: 26px;
+    padding-top: 10px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-radius: 10px;
+}
+
+.page-title{
+    color: black;
+    margin-left: 150px;
+}
+
+.price{
+    width: 312px;
+    background-color: #DDDDDD;
+    margin-left: 30px;
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid #A9A9A9;
+}
+
+.pricec{
+    width: 312px;
+    background-color: #DDDDDD;
+    margin-top: 15px;
+    margin-left: 30px;
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid #A9A9A9;
+}
+
+.pricej{
+    width: 312px;
+    background-color: #DDDDDD;
+    margin-top: 15px;
+    margin-left: 30px;
+    padding-left: 23px;
+    padding-right: 23px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid #A9A9A9;
+}
+
+form{
+    width: 330px;
+    background-color: #30353a;
+    margin-left: 20px;
+    margin-top: 40px;
+    padding-left: 20px;
+    padding-right: 27px;
+    padding-top: 40px;
+    padding-bottom: 70px;
+}
+
+.quote{
+    margin-left: 16px;
+    margin-top: 16px;
+}
+
+.quotes{
+    width: 240px;
+    padding-left: 13px;
+    padding-right: 55px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    outline: green;
+}
+
+label{
+    color: white;
+    margin-left: 130px;
+    margin-bottom: 10px;
+}
+
+.btns{
+    color: white;
+    background-color: green;
+    font-size: 18px;
+    padding-left: 140px;
+    padding-right: 140px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    margin-left: 15px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 50px;
+}
+
+.btns:active{
+    color: green;
+    background-color: white;
+} 
+
+.gag{
+    color: white;
+    margin: 0;
+    margin-left: 50px;
+    margin-bottom: 30px;
+}
+
+h4{
+    margin-left: 86px;
+}
